@@ -1,0 +1,26 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="UnifiedSuite">
+    <parameter name="env" value="staging"/>
+    <parameter name="platform" value="web"/>
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="com.codesmith.listeners.EnhancedAllureListener"/>
+<!--        <listener class-name="com.codesmith.listeners.TestListener"/>-->
+    </listeners>
+    <test name="WebTests">
+        <classes>
+            <class name="com.codesmith.tests.web.WebLoginTest"/>
+        </classes>
+    </test>
+<!--      <test name="MobileTests">-->
+<!--        <classes>-->
+<!--          <class name="com.codesmith.tests.mobile.AndroidLoginTest"/>-->
+<!--          <class name="com.codesmith.tests.mobile.IOSLoginTest"/>-->
+<!--        </classes>-->
+<!--      </test>-->
+<!--      <test name="APITests">-->
+<!--        <classes>-->
+<!--          <class name="com.codesmith.tests.api.UsersAPITest"/>-->
+<!--        </classes>-->
+<!--      </test>-->
+</suite>

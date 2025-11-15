@@ -1,0 +1,93 @@
+[
+  {
+    "id": 32,
+    "name": "notifystore",
+    "streetAddress": "770 W Belmont Ave, Chicago, IL 60657",
+    "mapLink": "https://maps.app.goo.gl/vJ1yx65ghvAV4KTx5",
+    "city": "Illinois",
+    "state": "Illinois",
+    "phone": "1354645546",
+    "countryCode": "1",
+    "postalCode": "25484",
+    "deleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": 31,
+    "name": "TEST STORE 2",
+    "streetAddress": "Chicago",
+    "mapLink": "https://maps.app.goo.gl/eQvUDaLdZuGw1fms6",
+    "city": "Belmont",
+    "state": "Chicago",
+    "phone": "7083803883",
+    "countryCode": "1",
+    "postalCode": "12121212",
+    "deleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": 29,
+    "name": "TEST STORE",
+    "streetAddress": "510 W Belmont Ave, Chicago, IL 60657",
+    "mapLink": "https://maps.app.goo.gl/vJ1yx65ghvAV4KTx5",
+    "city": "Mysuru",
+    "state": "Illinois",
+    "phone": "8274937496",
+    "countryCode": "1",
+    "postalCode": "570025",
+    "deleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": 28,
+    "name": "Test Three",
+    "streetAddress": "510 W Belmont Ave, Chicago, IL 60657",
+    "mapLink": "https://maps.app.goo.gl/SCbswhFxBP1wkfdP9",
+    "city": "Chicago",
+    "state": "Karnataka",
+    "phone": "8274937497",
+    "countryCode": "1",
+    "postalCode": "570025",
+    "deleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": 27,
+    "name": "TEST TWO",
+    "streetAddress": "510 W Belmont Ave, Chicago, IL 60657",
+    "mapLink": "https://maps.app.goo.gl/vJ1yx65ghvAV4KTx5",
+    "city": "Mysuru",
+    "state": "Illinois",
+    "phone": "8274937492",
+    "countryCode": "1",
+    "postalCode": "570025",
+    "deleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": 24,
+    "name": "testswarupam store",
+    "streetAddress": "8006 47th Ave 1",
+    "mapLink": "https://maps.app.goo.gl/EhzgtbR9cWvjQpEb8",
+    "city": "Flushing",
+    "state": "NY",
+    "phone": "1234567890",
+    "countryCode": "1",
+    "postalCode": "11373",
+    "deleted": false,
+    "deletedAt": null
+  },
+  {
+    "id": 1,
+    "name": "HarvestTime",
+    "streetAddress": "1632 W Lawrence Ave Unit 54",
+    "mapLink": "https://maps.app.goo.gl/pwXXXeF4oyg7MFMj7",
+    "city": "Illinois",
+    "state": "Warkshire",
+    "phone": "1234543219",
+    "countryCode": "1",
+    "postalCode": "421347",
+    "deleted": false,
+    "deletedAt": null
+  }
+]
