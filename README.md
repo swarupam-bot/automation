@@ -195,7 +195,4 @@ and automatically attached to Allure reports.
 3. Commit changes (`git commit -m 'Add new utility'`)  
 4. Push & create a Pull Request  
 
----
 
-## 📜 License
-MIT License – free to use and modify.
